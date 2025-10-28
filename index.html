@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://kit.fontawesome.com/56e99bda0c.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <div class="container">
+      <nav>
+        <img src="images/logo.jpg" class="logo" />
+        <ul id="sidemenu">
+          <li><a href="#header">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+        </ul>
+        <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+      </nav>
+
+      <div class="header-text">
+        <img
+          src="images/portfolio profile pic.jpg"
+          alt="Profile Picture"
+          class="profile-picture"
+        />
+        <h1>Hi, I'm <span>Abhisek</span></h1>
+        <p>Frontend Developer | Web Developer</p>
+      </div>
+    </div>
+    <!--  -------about------   --->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/user img.jpg">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Frontend developer skilled in Core Java,  HTML, CSS, JavaScript, React, SQL, MS Excel, and Nodejs. With a strong analytical mindset and problem-solving skills, I am eager to contribute to dynamic web projects and create engaging user experiences. Actively seeking opportunities to leverage my technical expertise in a challenging development role that drives innovation and organizational success. </p>
+                   
+
+                        <div class="tab-title">
+                            <div class="tab-links active-links" onclick="opentab('skills')">Skills</div>
+                            <div class="tab-links"  onclick="opentab('Education')">Education</div>
+                            <div class="tab-links"  onclick="opentab('Projects')">Projects</div>
+                        </div>
+                        <div class="contents active-tab" id="skills">
+                          <ul>
+                            <li><span>Web Technologies</span><br>HTML, CSS, JavaScript, React Js, Nodejs</li>
+                            <li><span>Programming Languages</span><br>Java, OOPS</li>
+                            <li><span>Frameworks/Libraries</span><br>Bootstrap, Tailwind</li>
+                            <li><span>Database Management</span><br>SQL, MS Excel, Basic Database Management</li>
+                            <li><span>Tools/Platforms</span><br>Github, VS Code, IntelliJ IDEA</li>
+                            <li><span>Social Skills</span><br>Analytical Thinking, Problem Solving, Team collaboration, Effective Communication</li>
+                            
+                          </ul>
+                        </div>
+                        <div class="contents" id="Education">
+                          <ul>
+                            <li><span>2023</span><br>B.tech from Asansol Engineering College <br>CGPA - 8.93</li>
+                            <li><span>2019</span><br>10+2 from DAV Public School, Bokaro <br>Percentage - 61.2%</li>
+                            <li><span>2017</span><br>10th from Doon Public School <br>CGPA - 8.6</li>
+                          </ul>
+                        </div>
+                        <div class="contents" id="Projects">
+                          <ul>
+                            <li><span>Portfolio website using HTML, CSS, JavaScript</span><br>Developed a fully responsive personal portfolio website using HTML, CSS, and JavaScript. Included key sections: name, image, skills, projects, work experience, and education details. Added features for services, work portfolio, and a contact form.</li>
+                            <li><span>Rock Paper Scissor Game</span><br>Developed an interactive Rock Paper Scissors game using HTML, CSS, and JavaScript, featuring real-time score tracking, responsive design, and smooth animations.</li>
+                            <li><span>Login-Signup Page</span><br>Developed a responsive login and signup page using HTML, CSS, and JavaScript, featuring form validation, smooth animations, and dynamic user feedback for an enhanced user experience.</li>                           </li>
+                            <li><span>Music Player</span><br>Developed a responsive music player using HTML, CSS, and JavaScript, featuring custom controls, playlist management, and seamless playback with visually appealing UI elements.</li>
+                          </ul>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<!----  -------------SERVICES-----------  ---->
+<div id="services">
+<div class="container">
+  <h1 class="sub-title">My services</h1>
+  <div class="services-list">
+    <div>
+      <i class="fa-solid fa-code"></i>
+      <h2>Responsive Web Design</h2>
+      <p>Creative web designer skilled in HTML, CSS, and JavaScript, React js, passionate about building clean, responsive, and user-friendly websites. Always eager to take on new challenges and stay up-to-date with the latest design trends.</p>
+      <a href="#">Learn More</a>
+    </div>
+    <div>
+      <i class="fa-solid fa-crop"></i>
+      <h2>UI/UX</h2>
+      <p>Designing clean, intuitive, and user-friendly interfaces that enhance user engagement and satisfaction.</p>
+      <a href="#">Learn More</a>
+    </div>
+    <div>
+      <i class="fa-brands fa-app-store-ios"></i>
+      <h2>Frontend Development</h2>
+      <p>Developing user interfaces using HTML, CSS, JavaScript, and frameworks like React to create interactive, dynamic websites.</p>
+      <a href="#">Learn More</a>
+    </div>
+    <div>
+      <i class="fa-solid fa-gears"></i>
+      <h2>API Integration</h2>
+      <p>Connecting websites to third-party services and APIs for enhanced functionality, such as payment systems or social media integration.</p>
+      <a href="#">Learn More</a>
+    </div>
+  </div>
+</div>
+</div>
+<!----  -------------MY WORK PORTFOLIO-----------  ---->
+<div id="portfolio">
+  <div class="container">
+    <h1 class="sub-title">My Work</h1>
+    <div class="work-list">
+      <div class="work">
+        <img src="images/work-1.png">
+        <div class="layer">
+          <h3>Weather App</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium rerum quam ipsum sed.</p>
+          <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <div class="work">
+        <img src="images/work-2.png">
+        <div class="layer">
+          <h3>Music Player</h3>
+          <p>This music player, built with HTML, CSS, and JavaScript, offers a user-friendly interface with features like play/pause, track navigation, and volume control, providing a seamless audio experience.</p>
+          <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <div class="work">
+        <img src="images/work-3.png">
+        <div class="layer">
+          <h3>Shoping App</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium rerum quam ipsum sed </p>
+          <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+       <div class="work">
+        <img src="images/work-4.png">
+        <div class="layer">
+          <h3>TO-DO-LIST</h3>
+          <p>This to-do list app, built with HTML, CSS, and JavaScript, allows users to add, mark as complete, and delete tasks, providing a simple and efficient task management solution.</p>
+          <a href="https://itzabhisek.github.io/TO-DO-LIST/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+    </div>
+    <div class="work">
+      <img src="images/work-3.png">
+      <div class="layer">
+        <h3>Shoping App</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium rerum quam ipsum sed </p>
+        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+  </div>
+    </div>
+<a href="#" class="btn">See More</a>
+  </div>
+</div>
+
+<!----  -------------contact-----------  ---->
+<div id="contact">
+<div class="container">
+  <div class="row">
+    <div class="contact-left">
+<h1 class="sub-title">Contact Me</h1>
+<p><i class="fa-solid fa-paper-plane"></i> abhi.mahato2000gmail.com</p>
+<p><i class="fa-solid fa-phone"></i> 9334412671 </p>
+<div class="social-icons">
+<a href="https://www.linkedin.com/in/abhisek-mahato-97302924a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fa-brands fa-linkedin"></i></a>
+</div>
+<a href="images/RESUME_dev.pdf" download class="btn btn2">Download CV</a>
+    </div>
+    <div class="contact-right">
+      <form>
+        <input type="text" name="Name" placeholder="Your Name" required>
+        <input type="email" name="Email" placeholder="Your Email " required>
+        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+        <button type="submit" class="btn btn2">Submit</button>
+      </form>
+    </div>
+  </div>
+</div>
+</div>
+
+
+<script>
+      var tablinks = document.getElementsByClassName("tab-links")
+      var tabcontents = document.getElementsByClassName("contents")
+
+    function opentab(tabname){
+            for(tablink of tablinks){
+               tablink.classList.remove("active-links");
+            }
+            for(tabcontent of tabcontents){
+  tabcontent.classList.remove("active-tab");
+}
+event.currentTarget.classList.add("active-links")
+document.getElementById(tabname).classList.add("active-tab");
+ }
+</script>
+
+<script>
+  var sidemenu = document.getElementById("sidemenu");
+
+  function openmenu(){
+    sidemenu.style.right = "0";
+  }
+  function closemenu(){
+    sidemenu.style.right = "-200px";
+  }
+</script>
+
+
+
+  </body>
+</html>
